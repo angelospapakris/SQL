@@ -1,0 +1,7 @@
+ -- exercise01
+ SELECT COUNT(Name)
+ FROM country;
+ 
+ -- SOSSS THELOUME MIA FORA TIN KATHE XWRAA
+ SELECT COUNT(DISTINCT CountryCode) 
+ FROM city;
